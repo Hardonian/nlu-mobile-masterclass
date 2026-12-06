@@ -1,0 +1,2 @@
+- **Google ADK ()** — Apache-2.0: Clean multi-provider agent boundary patterns.
+- **Mastra Core ()** — Apache-2.0: TypeScript workflow orchestration concepts.
